@@ -321,4 +321,20 @@ footer {
         gap: 15px;
     }
 
+
+}
+
+
+@media (max-width: 1024px) {
+    body {
+        display: none;
+    }
+
+    body::before {
+        content: "This website is available only on Desktop 💻";
+        display: block;
+        text-align: center;
+        padding-top: 40vh;
+        font-size: 20px;
+    }
 }
